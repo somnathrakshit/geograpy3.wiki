@@ -1,0 +1,2064 @@
+{
+    "regions": [
+        {
+            "name": "Afghanistan",
+            "wikidataid": "Q889",
+            "lat": "34",
+            "lon": "66",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AF"
+        },
+        {
+            "name": "Albania",
+            "wikidataid": "Q222",
+            "lat": "41",
+            "lon": "20",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AL"
+        },
+        {
+            "name": "Algeria",
+            "wikidataid": "Q262",
+            "lat": "28",
+            "lon": "1",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DZ"
+        },
+        {
+            "name": "Andorra",
+            "wikidataid": "Q228",
+            "lat": "42.558333333333",
+            "lon": "1.5552777777778",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AD"
+        },
+        {
+            "name": "Angola",
+            "wikidataid": "Q916",
+            "lat": "-12.35",
+            "lon": "17.35",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AO"
+        },
+        {
+            "name": "Antigua and Barbuda",
+            "wikidataid": "Q781",
+            "lat": "17.116666666667",
+            "lon": "-61.85",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AG"
+        },
+        {
+            "name": "Argentina",
+            "wikidataid": "Q414",
+            "lat": "-34",
+            "lon": "-64",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AR"
+        },
+        {
+            "name": "Armenia",
+            "wikidataid": "Q399",
+            "lat": "40.383333",
+            "lon": "44.95",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AM"
+        },
+        {
+            "name": "Australia",
+            "wikidataid": "Q408",
+            "lat": "-28",
+            "lon": "137",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "AUS"
+            ],
+            "partOf": null,
+            "iso": "AU"
+        },
+        {
+            "name": "Austria",
+            "wikidataid": "Q40",
+            "lat": "48",
+            "lon": "14",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "AUT"
+            ],
+            "partOf": null,
+            "iso": "AT"
+        },
+        {
+            "name": "Azerbaijan",
+            "wikidataid": "Q227",
+            "lat": "40.3",
+            "lon": "47.7",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AZ"
+        },
+        {
+            "name": "Bahrain",
+            "wikidataid": "Q398",
+            "lat": "26.0675",
+            "lon": "50.551111",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BH"
+        },
+        {
+            "name": "Bangladesh",
+            "wikidataid": "Q902",
+            "lat": "24.016667",
+            "lon": "89.866667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BD"
+        },
+        {
+            "name": "Barbados",
+            "wikidataid": "Q244",
+            "lat": "13.17",
+            "lon": "-59.5525",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BB"
+        },
+        {
+            "name": "Belarus",
+            "wikidataid": "Q184",
+            "lat": "53.528333333333",
+            "lon": "28.046666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BY"
+        },
+        {
+            "name": "Belgium",
+            "wikidataid": "Q31",
+            "lat": "50.641111111111",
+            "lon": "4.6680555555556",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BE"
+        },
+        {
+            "name": "Belize",
+            "wikidataid": "Q242",
+            "lat": "17.066666666667",
+            "lon": "-88.7",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BZ"
+        },
+        {
+            "name": "Benin",
+            "wikidataid": "Q962",
+            "lat": "8.8333333333333",
+            "lon": "2.1833333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BJ"
+        },
+        {
+            "name": "Bhutan",
+            "wikidataid": "Q917",
+            "lat": "27.45",
+            "lon": "90.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BT"
+        },
+        {
+            "name": "Bolivia",
+            "wikidataid": "Q750",
+            "lat": "-17.056869611111",
+            "lon": "-64.991228611111",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BO"
+        },
+        {
+            "name": "Bosnia and Herzegovina",
+            "wikidataid": "Q225",
+            "lat": "44",
+            "lon": "18",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BA"
+        },
+        {
+            "name": "Botswana",
+            "wikidataid": "Q963",
+            "lat": "-22.2",
+            "lon": "23.7",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BW"
+        },
+        {
+            "name": "Brazil",
+            "wikidataid": "Q155",
+            "lat": "-14",
+            "lon": "-53",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BR"
+        },
+        {
+            "name": "Brunei",
+            "wikidataid": "Q921",
+            "lat": "4.4",
+            "lon": "114.566667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BN"
+        },
+        {
+            "name": "Bulgaria",
+            "wikidataid": "Q219",
+            "lat": "42.75",
+            "lon": "25.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BG"
+        },
+        {
+            "name": "Burkina Faso",
+            "wikidataid": "Q965",
+            "lat": "12.266667",
+            "lon": "-2.066667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BF"
+        },
+        {
+            "name": "Burundi",
+            "wikidataid": "Q967",
+            "lat": "-3.666667",
+            "lon": "29.816667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BI"
+        },
+        {
+            "name": "Cambodia",
+            "wikidataid": "Q424",
+            "lat": "12.6",
+            "lon": "105",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KH"
+        },
+        {
+            "name": "Cameroon",
+            "wikidataid": "Q1009",
+            "lat": "7",
+            "lon": "12",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CM"
+        },
+        {
+            "name": "Canada",
+            "wikidataid": "Q16",
+            "lat": "56",
+            "lon": "-109",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CA"
+        },
+        {
+            "name": "Cape Verde",
+            "wikidataid": "Q1011",
+            "lat": "15.916666666667",
+            "lon": "-24.083333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CV"
+        },
+        {
+            "name": "Central African Republic",
+            "wikidataid": "Q929",
+            "lat": "6.7",
+            "lon": "20.9",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CF"
+        },
+        {
+            "name": "Chad",
+            "wikidataid": "Q657",
+            "lat": "15.466667",
+            "lon": "19.4",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TD"
+        },
+        {
+            "name": "Chile",
+            "wikidataid": "Q298",
+            "lat": "-33",
+            "lon": "-71",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CL"
+        },
+        {
+            "name": "Colombia",
+            "wikidataid": "Q739",
+            "lat": "4",
+            "lon": "-74",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CO"
+        },
+        {
+            "name": "Comoros",
+            "wikidataid": "Q970",
+            "lat": "-12.183333",
+            "lon": "44.233333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KM"
+        },
+        {
+            "name": "Costa Rica",
+            "wikidataid": "Q800",
+            "lat": "10",
+            "lon": "-84",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CR"
+        },
+        {
+            "name": "Croatia",
+            "wikidataid": "Q224",
+            "lat": "45.25",
+            "lon": "15.466667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "HR"
+        },
+        {
+            "name": "Cuba",
+            "wikidataid": "Q241",
+            "lat": "22",
+            "lon": "-79.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CU"
+        },
+        {
+            "name": "Cyprus",
+            "wikidataid": "Q229",
+            "lat": "35",
+            "lon": "33",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CY"
+        },
+        {
+            "name": "Czech Republic",
+            "wikidataid": "Q213",
+            "lat": "50",
+            "lon": "16",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Czechia"
+            ],
+            "partOf": null,
+            "iso": "CZ"
+        },
+        {
+            "name": "Democratic Republic of the Congo",
+            "wikidataid": "Q974",
+            "lat": "-2.88",
+            "lon": "23.656",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CD"
+        },
+        {
+            "name": "Denmark",
+            "wikidataid": "Q35",
+            "lat": "56",
+            "lon": "10",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DK"
+        },
+        {
+            "name": "Djibouti",
+            "wikidataid": "Q977",
+            "lat": "11.8",
+            "lon": "42.433333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DJ"
+        },
+        {
+            "name": "Dominica",
+            "wikidataid": "Q784",
+            "lat": "15.416667",
+            "lon": "-61.333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DM"
+        },
+        {
+            "name": "Dominican Republic",
+            "wikidataid": "Q786",
+            "lat": "18.8",
+            "lon": "-70.2",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DO"
+        },
+        {
+            "name": "East Timor",
+            "wikidataid": "Q574",
+            "lat": "-8.966667",
+            "lon": "125.75",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TL"
+        },
+        {
+            "name": "Ecuador",
+            "wikidataid": "Q736",
+            "lat": "-1",
+            "lon": "-78",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "EC",
+                "ECU",
+                "Ecuador"
+            ],
+            "partOf": null,
+            "iso": "EC"
+        },
+        {
+            "name": "Egypt",
+            "wikidataid": "Q79",
+            "lat": "27",
+            "lon": "29",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "EG"
+        },
+        {
+            "name": "El Salvador",
+            "wikidataid": "Q792",
+            "lat": "13.668889",
+            "lon": "-88.866111",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SV"
+        },
+        {
+            "name": "Equatorial Guinea",
+            "wikidataid": "Q983",
+            "lat": "1.5",
+            "lon": "10",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GQ"
+        },
+        {
+            "name": "Eritrea",
+            "wikidataid": "Q986",
+            "lat": "15.483333",
+            "lon": "38.25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ER"
+        },
+        {
+            "name": "Estonia",
+            "wikidataid": "Q191",
+            "lat": "59",
+            "lon": "26",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Estonia"
+            ],
+            "partOf": null,
+            "iso": "EE"
+        },
+        {
+            "name": "Eswatini",
+            "wikidataid": "Q1050",
+            "lat": "-26.483333",
+            "lon": "31.433333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SZ"
+        },
+        {
+            "name": "Ethiopia",
+            "wikidataid": "Q115",
+            "lat": "9",
+            "lon": "40",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ET"
+        },
+        {
+            "name": "Federated States of Micronesia",
+            "wikidataid": "Q702",
+            "lat": "6.9166666666667",
+            "lon": "158.18333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "FM"
+            ],
+            "partOf": null,
+            "iso": "FM"
+        },
+        {
+            "name": "Fiji",
+            "wikidataid": "Q712",
+            "lat": "-18",
+            "lon": "178",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Fiji"
+            ],
+            "partOf": null,
+            "iso": "FJ"
+        },
+        {
+            "name": "Finland",
+            "wikidataid": "Q33",
+            "lat": "65",
+            "lon": "27",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "FI"
+        },
+        {
+            "name": "France",
+            "wikidataid": "Q142",
+            "lat": "47",
+            "lon": "2",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "FR"
+        },
+        {
+            "name": "Gabon",
+            "wikidataid": "Q1000",
+            "lat": "-0.68333055555556",
+            "lon": "11.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GA"
+        },
+        {
+            "name": "Georgia",
+            "wikidataid": "Q230",
+            "lat": "42.016669444444",
+            "lon": "43.733330555556",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GE"
+        },
+        {
+            "name": "Germany",
+            "wikidataid": "Q183",
+            "lat": "51",
+            "lon": "10",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DE"
+        },
+        {
+            "name": "Ghana",
+            "wikidataid": "Q117",
+            "lat": "8",
+            "lon": "-0.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GH"
+        },
+        {
+            "name": "Greece",
+            "wikidataid": "Q41",
+            "lat": "38.5",
+            "lon": "23",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GR"
+        },
+        {
+            "name": "Grenada",
+            "wikidataid": "Q769",
+            "lat": "12.116667",
+            "lon": "-61.666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GD"
+        },
+        {
+            "name": "Greenland",
+            "wikidataid": "Q223",
+            "lat": "72",
+            "lon": "-40",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GL"
+        },
+        {
+            "name": "Guatemala",
+            "wikidataid": "Q774",
+            "lat": "15.5",
+            "lon": "-90.25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GT"
+        },
+        {
+            "name": "Guinea",
+            "wikidataid": "Q1006",
+            "lat": "10",
+            "lon": "-11",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GN"
+        },
+        {
+            "name": "Guinea-Bissau",
+            "wikidataid": "Q1007",
+            "lat": "12",
+            "lon": "-15",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GW"
+        },
+        {
+            "name": "Guyana",
+            "wikidataid": "Q734",
+            "lat": "5.733333",
+            "lon": "-59.316667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GY"
+        },
+        {
+            "name": "Haiti",
+            "wikidataid": "Q790",
+            "lat": "19",
+            "lon": "-72.8",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "HT"
+        },
+        {
+            "name": "Honduras",
+            "wikidataid": "Q783",
+            "lat": "14.633333",
+            "lon": "-86.816667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "HN"
+        },
+        {
+            "name": "Hungary",
+            "wikidataid": "Q28",
+            "lat": "47",
+            "lon": "19",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "HU"
+        },
+        {
+            "name": "Iceland",
+            "wikidataid": "Q189",
+            "lat": "65",
+            "lon": "-19",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IS"
+        },
+        {
+            "name": "India",
+            "wikidataid": "Q668",
+            "lat": "22.8",
+            "lon": "83",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "India"
+            ],
+            "partOf": null,
+            "iso": "IN"
+        },
+        {
+            "name": "Indonesia",
+            "wikidataid": "Q252",
+            "lat": "-2",
+            "lon": "118",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ID"
+        },
+        {
+            "name": "Iran",
+            "wikidataid": "Q794",
+            "lat": "32",
+            "lon": "53",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IR"
+        },
+        {
+            "name": "Iraq",
+            "wikidataid": "Q796",
+            "lat": "33",
+            "lon": "43",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IQ"
+        },
+        {
+            "name": "Ireland",
+            "wikidataid": "Q27",
+            "lat": "53",
+            "lon": "-8",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IE"
+        },
+        {
+            "name": "Israel",
+            "wikidataid": "Q801",
+            "lat": "31",
+            "lon": "35",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IL"
+        },
+        {
+            "name": "Italy",
+            "wikidataid": "Q38",
+            "lat": "42.5",
+            "lon": "12.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "IT"
+        },
+        {
+            "name": "Ivory Coast",
+            "wikidataid": "Q1008",
+            "lat": "8",
+            "lon": "-6",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CI"
+        },
+        {
+            "name": "Jamaica",
+            "wikidataid": "Q766",
+            "lat": "18.18",
+            "lon": "-77.4",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "JM"
+        },
+        {
+            "name": "Japan",
+            "wikidataid": "Q17",
+            "lat": "35",
+            "lon": "136",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Japan"
+            ],
+            "partOf": null,
+            "iso": "JP"
+        },
+        {
+            "name": "Jordan",
+            "wikidataid": "Q810",
+            "lat": "31.2",
+            "lon": "36.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "JO"
+        },
+        {
+            "name": "Kazakhstan",
+            "wikidataid": "Q232",
+            "lat": "48",
+            "lon": "68",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KZ"
+        },
+        {
+            "name": "Kenya",
+            "wikidataid": "Q114",
+            "lat": "0.1",
+            "lon": "38",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KE"
+        },
+        {
+            "name": "Kingdom of Denmark",
+            "wikidataid": "Q756617",
+            "lat": "72",
+            "lon": "-40",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "DK"
+        },
+        {
+            "name": "Kingdom of the Netherlands",
+            "wikidataid": "Q29999",
+            "lat": "52.366666666667",
+            "lon": "4.8833333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Netherlands",
+                "The Netherlands"
+            ],
+            "partOf": null,
+            "iso": "NL"
+        },
+        {
+            "name": "Kiribati",
+            "wikidataid": "Q710",
+            "lat": "1.4666666666667",
+            "lon": "173.03333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Kiribati"
+            ],
+            "partOf": null,
+            "iso": "KI"
+        },
+        {
+            "name": "Kuwait",
+            "wikidataid": "Q817",
+            "lat": "29.166667",
+            "lon": "47.6",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KW"
+        },
+        {
+            "name": "Kyrgyzstan",
+            "wikidataid": "Q813",
+            "lat": "41",
+            "lon": "75",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KG"
+        },
+        {
+            "name": "Laos",
+            "wikidataid": "Q819",
+            "lat": "18.2",
+            "lon": "104",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LA"
+        },
+        {
+            "name": "Latvia",
+            "wikidataid": "Q211",
+            "lat": "57",
+            "lon": "25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LV"
+        },
+        {
+            "name": "Lebanon",
+            "wikidataid": "Q822",
+            "lat": "33.833333",
+            "lon": "35.766667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LB"
+        },
+        {
+            "name": "Lesotho",
+            "wikidataid": "Q1013",
+            "lat": "-29.55",
+            "lon": "28.25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LS"
+        },
+        {
+            "name": "Liberia",
+            "wikidataid": "Q1014",
+            "lat": "6.533333",
+            "lon": "-9.75",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LR"
+        },
+        {
+            "name": "Libya",
+            "wikidataid": "Q1016",
+            "lat": "27",
+            "lon": "17",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LY"
+        },
+        {
+            "name": "Liechtenstein",
+            "wikidataid": "Q347",
+            "lat": "47.145",
+            "lon": "9.553889",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LI"
+        },
+        {
+            "name": "Lithuania",
+            "wikidataid": "Q37",
+            "lat": "55.2",
+            "lon": "24",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LT"
+        },
+        {
+            "name": "Luxembourg",
+            "wikidataid": "Q32",
+            "lat": "49.77",
+            "lon": "6.13",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LU"
+        },
+        {
+            "name": "Madagascar",
+            "wikidataid": "Q1019",
+            "lat": "-20",
+            "lon": "47",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MG"
+        },
+        {
+            "name": "Malawi",
+            "wikidataid": "Q1020",
+            "lat": "-13",
+            "lon": "34",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MW"
+        },
+        {
+            "name": "Malaysia",
+            "wikidataid": "Q833",
+            "lat": "3",
+            "lon": "108",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MY"
+        },
+        {
+            "name": "Maldives",
+            "wikidataid": "Q826",
+            "lat": "3.2",
+            "lon": "73.22",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MV"
+        },
+        {
+            "name": "Mali",
+            "wikidataid": "Q912",
+            "lat": "17",
+            "lon": "-4",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ML"
+        },
+        {
+            "name": "Malta",
+            "wikidataid": "Q233",
+            "lat": "35.883333333333",
+            "lon": "14.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MT"
+        },
+        {
+            "name": "Marshall Islands",
+            "wikidataid": "Q709",
+            "lat": "7.1166666666667",
+            "lon": "171.06666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "MH"
+            ],
+            "partOf": null,
+            "iso": "MH"
+        },
+        {
+            "name": "Mauritania",
+            "wikidataid": "Q1025",
+            "lat": "21",
+            "lon": "-11",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MR"
+        },
+        {
+            "name": "Mauritius",
+            "wikidataid": "Q1027",
+            "lat": "-20.2",
+            "lon": "57.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MU"
+        },
+        {
+            "name": "Mexico",
+            "wikidataid": "Q96",
+            "lat": "23",
+            "lon": "-102",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MX"
+        },
+        {
+            "name": "Moldova",
+            "wikidataid": "Q217",
+            "lat": "47.25",
+            "lon": "28.516667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MD"
+        },
+        {
+            "name": "Monaco",
+            "wikidataid": "Q235",
+            "lat": "43.733333333333",
+            "lon": "7.4166666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MC"
+        },
+        {
+            "name": "Mongolia",
+            "wikidataid": "Q711",
+            "lat": "47",
+            "lon": "104",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MN"
+        },
+        {
+            "name": "Montenegro",
+            "wikidataid": "Q236",
+            "lat": "42.766667",
+            "lon": "19.216667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ME"
+        },
+        {
+            "name": "Morocco",
+            "wikidataid": "Q1028",
+            "lat": "32",
+            "lon": "-6",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MA"
+        },
+        {
+            "name": "Mozambique",
+            "wikidataid": "Q1029",
+            "lat": "-19",
+            "lon": "35",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "MZ"
+        },
+        {
+            "name": "Myanmar",
+            "wikidataid": "Q836",
+            "lat": "22",
+            "lon": "96",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Burma",
+                "Myanmar"
+            ],
+            "partOf": null,
+            "iso": "MM"
+        },
+        {
+            "name": "Namibia",
+            "wikidataid": "Q1030",
+            "lat": "-23",
+            "lon": "17",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NA"
+        },
+        {
+            "name": "Nauru",
+            "wikidataid": "Q697",
+            "lat": "-0.53333333333333",
+            "lon": "166.93333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NR"
+        },
+        {
+            "name": "Nepal",
+            "wikidataid": "Q837",
+            "lat": "28",
+            "lon": "84",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NP"
+        },
+        {
+            "name": "New Zealand",
+            "wikidataid": "Q664",
+            "lat": "-41.2",
+            "lon": "174",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NZ"
+        },
+        {
+            "name": "Nicaragua",
+            "wikidataid": "Q811",
+            "lat": "13",
+            "lon": "-85",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NI"
+        },
+        {
+            "name": "Niger",
+            "wikidataid": "Q1032",
+            "lat": "17",
+            "lon": "10",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NE"
+        },
+        {
+            "name": "Nigeria",
+            "wikidataid": "Q1033",
+            "lat": "9",
+            "lon": "8",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "NG",
+                "Nigeria"
+            ],
+            "partOf": null,
+            "iso": "NG"
+        },
+        {
+            "name": "North Korea",
+            "wikidataid": "Q423",
+            "lat": "40",
+            "lon": "127",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KP"
+        },
+        {
+            "name": "North Macedonia",
+            "wikidataid": "Q221",
+            "lat": "41.65",
+            "lon": "21.716667",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "FYROM"
+            ],
+            "partOf": null,
+            "iso": "MK"
+        },
+        {
+            "name": "Norway",
+            "wikidataid": "Q20",
+            "lat": "65",
+            "lon": "11",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "NO"
+        },
+        {
+            "name": "Oman",
+            "wikidataid": "Q842",
+            "lat": "21",
+            "lon": "57",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "OM"
+        },
+        {
+            "name": "Pakistan",
+            "wikidataid": "Q843",
+            "lat": "30",
+            "lon": "71",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PK"
+        },
+        {
+            "name": "Palau",
+            "wikidataid": "Q695",
+            "lat": "7.466667",
+            "lon": "134.55",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "PW"
+            ],
+            "partOf": null,
+            "iso": "PW"
+        },
+        {
+            "name": "Panama",
+            "wikidataid": "Q804",
+            "lat": "8.616667",
+            "lon": "-80.366667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PA"
+        },
+        {
+            "name": "Papua New Guinea",
+            "wikidataid": "Q691",
+            "lat": "-6.3",
+            "lon": "147",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PG"
+        },
+        {
+            "name": "State of Palestine",
+            "wikidataid": "Q219060",
+            "lat": "32",
+            "lon": "35.25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PS"
+        },
+        {
+            "name": "Paraguay",
+            "wikidataid": "Q733",
+            "lat": "-23.5",
+            "lon": "-58",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PY"
+        },
+        {
+            "name": "People's Republic of China",
+            "wikidataid": "Q148",
+            "lat": "35.844722222222",
+            "lon": "103.45194444444",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "China",
+                "PRC"
+            ],
+            "partOf": null,
+            "iso": "CN"
+        },
+        {
+            "name": "Peru",
+            "wikidataid": "Q419",
+            "lat": "-9.4",
+            "lon": "-76",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PE"
+        },
+        {
+            "name": "Philippines",
+            "wikidataid": "Q928",
+            "lat": "12",
+            "lon": "123",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "PH",
+                "RP"
+            ],
+            "partOf": null,
+            "iso": "PH"
+        },
+        {
+            "name": "Poland",
+            "wikidataid": "Q36",
+            "lat": "52",
+            "lon": "19",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PL"
+        },
+        {
+            "name": "Portugal",
+            "wikidataid": "Q45",
+            "lat": "38.7",
+            "lon": "-9.1833333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "PT"
+        },
+        {
+            "name": "Qatar",
+            "wikidataid": "Q846",
+            "lat": "25.269535",
+            "lon": "51.212767",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "QA"
+        },
+        {
+            "name": "Republic of the Congo",
+            "wikidataid": "Q971",
+            "lat": "-0.75",
+            "lon": "15.383330555556",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CG"
+        },
+        {
+            "name": "Romania",
+            "wikidataid": "Q218",
+            "lat": "46",
+            "lon": "25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "RO"
+        },
+        {
+            "name": "Russia",
+            "wikidataid": "Q159",
+            "lat": "66.416666666667",
+            "lon": "94.25",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "RU"
+        },
+        {
+            "name": "Rwanda",
+            "wikidataid": "Q1037",
+            "lat": "-1.9402777777778",
+            "lon": "29.873888888889",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "RW"
+        },
+        {
+            "name": "Saint Kitts and Nevis",
+            "wikidataid": "Q763",
+            "lat": "17.33",
+            "lon": "-62.666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "KN"
+        },
+        {
+            "name": "Saint Lucia",
+            "wikidataid": "Q760",
+            "lat": "13.883333",
+            "lon": "-61",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LC"
+        },
+        {
+            "name": "Saint Vincent and the Grenadines",
+            "wikidataid": "Q757",
+            "lat": "13.166666666667",
+            "lon": "-61.233333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "VC"
+        },
+        {
+            "name": "Samoa",
+            "wikidataid": "Q683",
+            "lat": "-14",
+            "lon": "-172",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "WS"
+        },
+        {
+            "name": "San Marino",
+            "wikidataid": "Q238",
+            "lat": "43.933333333333",
+            "lon": "12.466666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SM"
+        },
+        {
+            "name": "Saudi Arabia",
+            "wikidataid": "Q851",
+            "lat": "23.716667",
+            "lon": "44.116667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SA"
+        },
+        {
+            "name": "Senegal",
+            "wikidataid": "Q1041",
+            "lat": "14.366667",
+            "lon": "-14.283333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SN"
+        },
+        {
+            "name": "Serbia",
+            "wikidataid": "Q403",
+            "lat": "43.95",
+            "lon": "20.933333333333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "RS"
+        },
+        {
+            "name": "Seychelles",
+            "wikidataid": "Q1042",
+            "lat": "-7.1",
+            "lon": "52.766667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SC"
+        },
+        {
+            "name": "Sierra Leone",
+            "wikidataid": "Q1044",
+            "lat": "8.5",
+            "lon": "-11.916667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SL"
+        },
+        {
+            "name": "Singapore",
+            "wikidataid": "Q334",
+            "lat": "1.3",
+            "lon": "103.8",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SG"
+        },
+        {
+            "name": "Slovakia",
+            "wikidataid": "Q214",
+            "lat": "49",
+            "lon": "20",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SK"
+        },
+        {
+            "name": "Slovenia",
+            "wikidataid": "Q215",
+            "lat": "46",
+            "lon": "15",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SI"
+        },
+        {
+            "name": "Solomon Islands",
+            "wikidataid": "Q685",
+            "lat": "-9.4666666666667",
+            "lon": "159.81666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SB"
+        },
+        {
+            "name": "Somalia",
+            "wikidataid": "Q1045",
+            "lat": "6",
+            "lon": "47",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SO"
+        },
+        {
+            "name": "South Africa",
+            "wikidataid": "Q258",
+            "lat": "-29",
+            "lon": "24",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ZA"
+        },
+        {
+            "name": "South Korea",
+            "wikidataid": "Q884",
+            "lat": "36",
+            "lon": "128",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Korea"
+            ],
+            "partOf": null,
+            "iso": "KR"
+        },
+        {
+            "name": "South Sudan",
+            "wikidataid": "Q958",
+            "lat": "7",
+            "lon": "30",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SS"
+        },
+        {
+            "name": "Spain",
+            "wikidataid": "Q29",
+            "lat": "36.366588888889",
+            "lon": "-5.7303805555556",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "Spain"
+            ],
+            "partOf": null,
+            "iso": "ES"
+        },
+        {
+            "name": "Sri Lanka",
+            "wikidataid": "Q854",
+            "lat": "7",
+            "lon": "81",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "LK"
+        },
+        {
+            "name": "Sudan",
+            "wikidataid": "Q1049",
+            "lat": "15",
+            "lon": "32",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SD"
+        },
+        {
+            "name": "Suriname",
+            "wikidataid": "Q730",
+            "lat": "4",
+            "lon": "-56",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SR"
+        },
+        {
+            "name": "Sweden",
+            "wikidataid": "Q34",
+            "lat": "61",
+            "lon": "15",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SE"
+        },
+        {
+            "name": "Switzerland",
+            "wikidataid": "Q39",
+            "lat": "46.798562",
+            "lon": "8.231973",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "CH"
+        },
+        {
+            "name": "Syria",
+            "wikidataid": "Q858",
+            "lat": "35.216667",
+            "lon": "38.583333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "SY"
+        },
+        {
+            "name": "São Tomé and Príncipe",
+            "wikidataid": "Q1039",
+            "lat": "0.316667",
+            "lon": "6.6",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ST"
+        },
+        {
+            "name": "Tajikistan",
+            "wikidataid": "Q863",
+            "lat": "38.583333",
+            "lon": "71.366667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TJ"
+        },
+        {
+            "name": "Tanzania",
+            "wikidataid": "Q924",
+            "lat": "-6.307",
+            "lon": "34.854",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TZ"
+        },
+        {
+            "name": "Thailand",
+            "wikidataid": "Q869",
+            "lat": "14",
+            "lon": "101",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TH"
+        },
+        {
+            "name": "The Bahamas",
+            "wikidataid": "Q778",
+            "lat": "23.7",
+            "lon": "-76.4",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "BS"
+        },
+        {
+            "name": "The Gambia",
+            "wikidataid": "Q1005",
+            "lat": "13.5",
+            "lon": "-15.5",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "GM"
+        },
+        {
+            "name": "Togo",
+            "wikidataid": "Q945",
+            "lat": "8.25",
+            "lon": "1.183333",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TG"
+        },
+        {
+            "name": "Tonga",
+            "wikidataid": "Q678",
+            "lat": "-20.587778",
+            "lon": "-174.810278",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TO"
+        },
+        {
+            "name": "Trinidad and Tobago",
+            "wikidataid": "Q754",
+            "lat": "10.666666666667",
+            "lon": "-61.516666666667",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TT"
+        },
+        {
+            "name": "Tunisia",
+            "wikidataid": "Q948",
+            "lat": "34",
+            "lon": "10",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TN"
+        },
+        {
+            "name": "Turkey",
+            "wikidataid": "Q43",
+            "lat": "39",
+            "lon": "36",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TR"
+        },
+        {
+            "name": "Turkmenistan",
+            "wikidataid": "Q874",
+            "lat": "39",
+            "lon": "60",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TM"
+        },
+        {
+            "name": "Tuvalu",
+            "wikidataid": "Q672",
+            "lat": "-7.475",
+            "lon": "178.005556",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TV"
+        },
+        {
+            "name": "Taiwan",
+            "wikidataid": "Q865",
+            "lat": "24",
+            "lon": "121",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "TW"
+        },
+        {
+            "name": "Uganda",
+            "wikidataid": "Q1036",
+            "lat": "1.28",
+            "lon": "32.39",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "UG"
+        },
+        {
+            "name": "Ukraine",
+            "wikidataid": "Q212",
+            "lat": "49",
+            "lon": "32",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "UA"
+        },
+        {
+            "name": "United Arab Emirates",
+            "wikidataid": "Q878",
+            "lat": "24.4",
+            "lon": "54.3",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "AE"
+        },
+        {
+            "name": "United Kingdom",
+            "wikidataid": "Q145",
+            "lat": "54.6",
+            "lon": "-2",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "UK"
+            ],
+            "partOf": null,
+            "iso": "GB"
+        },
+        {
+            "name": "United States of America",
+            "wikidataid": "Q30",
+            "lat": "39.828175",
+            "lon": "-98.5795",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "America",
+                "UNITED STATES OF AMERICA",
+                "USA",
+                "United States",
+                "United States of America (the)"
+            ],
+            "partOf": null,
+            "iso": "US"
+        },
+        {
+            "name": "Uruguay",
+            "wikidataid": "Q77",
+            "lat": "-32.733333333333",
+            "lon": "-56.65",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "UY"
+        },
+        {
+            "name": "Uzbekistan",
+            "wikidataid": "Q265",
+            "lat": "41",
+            "lon": "66",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "UZ"
+        },
+        {
+            "name": "Vanuatu",
+            "wikidataid": "Q686",
+            "lat": "-16.633330555556",
+            "lon": "168.01666944444",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "VU"
+        },
+        {
+            "name": "Vatican City",
+            "wikidataid": "Q237",
+            "lat": "41.904",
+            "lon": "12.453",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "VA"
+        },
+        {
+            "name": "Venezuela",
+            "wikidataid": "Q717",
+            "lat": "8",
+            "lon": "-67",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "VE"
+        },
+        {
+            "name": "Vietnam",
+            "wikidataid": "Q881",
+            "lat": "16",
+            "lon": "108",
+            "locationKind": "Country",
+            "level": 3,
+            "labels": [
+                "VN"
+            ],
+            "partOf": null,
+            "iso": "VN"
+        },
+        {
+            "name": "Yemen",
+            "wikidataid": "Q805",
+            "lat": "15.5",
+            "lon": "48",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "YE"
+        },
+        {
+            "name": "Zambia",
+            "wikidataid": "Q953",
+            "lat": "-14",
+            "lon": "28",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ZM"
+        },
+        {
+            "name": "Zimbabwe",
+            "wikidataid": "Q954",
+            "lat": "-19",
+            "lon": "30",
+            "locationKind": "Country",
+            "level": 3,
+            "partOf": null,
+            "iso": "ZW"
+        }
+    ]
+}
